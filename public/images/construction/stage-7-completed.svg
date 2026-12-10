@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F4F1EA"/>
+  <rect x="30" y="30" width="740" height="440" stroke="#1C1B18" stroke-width="1.5"/>
+  <polygon points="150,385 400,450 650,385 400,320" fill="#E8E2D5" stroke="#8F8B82" stroke-width="1"/>
+  <polygon points="220,375 400,425 400,315 220,265" fill="#FAF9F6" stroke="#1C1B18" stroke-width="2"/>
+  <polygon points="400,425 580,375 580,265 400,315" fill="#D4D2CC" stroke="#1C1B18" stroke-width="2"/>
+  <polygon points="210,265 400,315 400,205 210,155" fill="#FAF9F6" stroke="#1C1B18" stroke-width="2"/>
+  <polygon points="400,315 570,270 570,160 400,205" fill="#D4D2CC" stroke="#1C1B18" stroke-width="2"/>
+  <polygon points="195,155 400,210 585,160 380,105" fill="#B5B2AA" stroke="#1C1B18" stroke-width="2"/>
+  <polygon points="245,250 355,280 355,215 245,185" fill="#7A5438" stroke="#1C1B18" stroke-width="1.5"/>
+  <text x="50" y="70" font-family="monospace" font-size="13" fill="#5A614A">STAGE 07 // DEMONSTRATION ILLUSTRATION</text>
+  <text x="50" y="96" font-family="Georgia, serif" font-size="24" fill="#1C1B18">Completed Building Handover</text>
+</svg>

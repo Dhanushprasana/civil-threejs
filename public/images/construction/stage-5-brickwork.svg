@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F4F1EA"/>
+  <rect x="30" y="30" width="740" height="440" stroke="#1C1B18" stroke-width="1.5"/>
+  <!-- Masonry Walls -->
+  <polygon points="220,380 400,430 400,300 220,250" fill="#A65D43" fill-opacity="0.82" stroke="#1C1B18" stroke-width="2"/>
+  <polygon points="400,430 580,380 580,250 400,300" fill="#8D4C35" fill-opacity="0.82" stroke="#1C1B18" stroke-width="2"/>
+  <!-- Window Opening -->
+  <polygon points="270,340 350,362 350,312 270,290" fill="#FAF9F6" stroke="#1C1B18" stroke-width="2"/>
+  <!-- Lintel Band -->
+  <polygon points="220,280 400,330 580,280 580,268 400,318 220,268" fill="#D4D2CC" stroke="#1C1B18" stroke-width="1.5"/>
+  <text x="50" y="70" font-family="monospace" font-size="13" fill="#A65D43">STAGE 05 // DEMONSTRATION ILLUSTRATION</text>
+  <text x="50" y="96" font-family="Georgia, serif" font-size="24" fill="#1C1B18">Brickwork &amp; MEP Rough-In</text>
+</svg>

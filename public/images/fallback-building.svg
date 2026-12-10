@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#F4F1EA" />
+  <g stroke="#1C1B18" stroke-width="2" stroke-linejoin="round">
+    <!-- Ground Plane -->
+    <polygon points="150,520 600,640 1050,520 600,400" fill="#E8E2D5" />
+    <!-- Ground Floor Mass -->
+    <polygon points="280,460 600,545 600,395 280,310" fill="#FAF9F6" />
+    <polygon points="600,545 920,460 920,310 600,395" fill="#D4D2CC" />
+    <!-- First Floor Mass -->
+    <polygon points="260,310 600,395 600,245 260,160" fill="#FAF9F6" />
+    <polygon points="600,395 900,315 900,165 600,245" fill="#D4D2CC" />
+    <!-- Roof Slab -->
+    <polygon points="240,160 600,250 920,165 560,75" fill="#B5B2AA" />
+    <!-- Teak Accent -->
+    <polygon points="320,325 480,365 480,275 320,235" fill="#7A5438" fill-opacity="0.85" />
+    <!-- Balcony Glass -->
+    <polygon points="260,310 460,360 460,320 260,270" fill="#8BB8C8" fill-opacity="0.5" />
+  </g>
+  <text x="600" y="685" text-anchor="middle" font-family="monospace" font-size="15" fill="#57534A">
+    STATIC FALLBACK ILLUSTRATION — THE COURTYARD RESIDENCE (WEBGL UNAVAILABLE)
+  </text>
+</svg>

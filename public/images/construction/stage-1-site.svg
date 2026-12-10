@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F4F1EA"/>
+  <rect x="30" y="30" width="740" height="440" stroke="#1C1B18" stroke-width="1.5"/>
+  <!-- Plot Grid -->
+  <polygon points="140,360 400,430 660,360 400,290" fill="#E8E2D5" stroke="#8F8B82" stroke-width="1.5"/>
+  <!-- Lime Centerline Marking -->
+  <polygon points="220,355 400,405 580,355 400,305" stroke="#A65D43" stroke-width="2" stroke-dasharray="8 5"/>
+  <!-- Burji Pillars -->
+  <rect x="215" y="335" width="10" height="25" fill="#1C1B18"/>
+  <rect x="575" y="335" width="10" height="25" fill="#1C1B18"/>
+  <rect x="395" y="285" width="10" height="25" fill="#1C1B18"/>
+  <rect x="395" y="385" width="10" height="25" fill="#1C1B18"/>
+  <text x="50" y="70" font-family="monospace" font-size="13" fill="#A65D43">STAGE 01 // DEMONSTRATION ILLUSTRATION</text>
+  <text x="50" y="96" font-family="Georgia, serif" font-size="24" fill="#1C1B18">Site Preparation &amp; Setting Out</text>
+</svg>

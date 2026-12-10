@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1050" fill="none">
+  <rect width="900" height="1050" fill="#FAF9F6" />
+  <!-- Architectural Drafting Grid -->
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1C1B18" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1050" fill="url(#grid)" />
+
+  <!-- Title Block -->
+  <rect x="40" y="30" width="820" height="990" stroke="#1C1B18" stroke-width="1.5" />
+  <rect x="40" y="930" width="820" height="90" fill="#F4F1EA" stroke="#1C1B18" stroke-width="1.5" />
+  <text x="65" y="968" font-family="Georgia, serif" font-size="22" fill="#1C1B18">THE COURTYARD RESIDENCE — GROUND FLOOR PLAN (DEMO)</text>
+  <text x="65" y="996" font-family="monospace" font-size="12" fill="#57534A">SCALE 1:100  |  BUILT-UP: 1,280 SQ.FT.  |  PLOT: 40'0" x 60'0"  |  ILLUSTRATIVE ARCHITECTURAL PLAN</text>
+  <text x="720" y="975" font-family="monospace" font-size="13" fill="#A65D43">DWG NO: A-101</text>
+
+  <!-- Plot Boundary -->
+  <rect x="110" y="95" width="680" height="780" stroke="#8F8B82" stroke-width="1.5" stroke-dasharray="8 6" />
+  <text x="450" y="82" text-anchor="middle" font-family="monospace" font-size="12" fill="#57534A">NORTH SETBACK (1.8m) — COMPOUND WALL</text>
+  <text x="450" y="895" text-anchor="middle" font-family="monospace" font-size="12" fill="#57534A">SOUTH ROAD FRONTAGE — ENTRY &amp; SLIDING GATE</text>
+
+  <!-- Main Building Footprint (480 x 560 centered) -->
+  <!-- Exterior Walls -->
+  <rect x="180" y="160" width="540" height="580" fill="#FFFFFF" stroke="#1C1B18" stroke-width="6" />
+
+  <!-- Car Porch (Front Right) -->
+  <rect x="470" y="540" width="250" height="200" fill="#EBEAE6" stroke="#1C1B18" stroke-width="2" />
+  <text x="595" y="635" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#1C1B18">CAR PORCH</text>
+  <text x="595" y="656" text-anchor="middle" font-family="monospace" font-size="11" fill="#57534A">3.4m × 5.2m</text>
+
+  <!-- Living Room (Front Left) -->
+  <rect x="180" y="450" width="290" height="290" fill="#FAF9F6" stroke="#1C1B18" stroke-width="2" />
+  <text x="325" y="590" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#1C1B18">DOUBLE-HEIGHT LIVING</text>
+  <text x="325" y="610" text-anchor="middle" font-family="monospace" font-size="11" fill="#57534A">4.6m × 4.8m</text>
+  <!-- Sofa Outline -->
+  <rect x="215" y="510" width="120" height="44" stroke="#8F8B82" stroke-width="1.5" fill="#F4F1EA" />
+  <rect x="235" y="570" width="80" height="36" stroke="#8F8B82" stroke-width="1.5" fill="#F4F1EA" />
+
+  <!-- Central Courtyard -->
+  <rect x="380" y="290" width="160" height="160" fill="#E8EFE5" stroke="#5A614A" stroke-width="2" stroke-dasharray="4 4" />
+  <circle cx="460" cy="370" r="28" fill="#5A614A" fill-opacity="0.2" stroke="#5A614A" stroke-width="1.5" />
+  <text x="460" y="366" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#5A614A">COURTYARD</text>
+  <text x="460" y="384" text-anchor="middle" font-family="monospace" font-size="10" fill="#5A614A">OPEN TO SKY</text>
+
+  <!-- Dining & Kitchen (Right Mid & Rear) -->
+  <rect x="540" y="290" width="180" height="250" fill="#FAF9F6" stroke="#1C1B18" stroke-width="2" />
+  <text x="630" y="405" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1C1B18">DINING</text>
+  <rect x="580" y="430" width="100" height="55" stroke="#8F8B82" stroke-width="1.5" fill="#F4F1EA" />
+
+  <rect x="470" y="160" width="250" height="130" fill="#FAF9F6" stroke="#1C1B18" stroke-width="2" />
+  <text x="595" y="220" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1C1B18">KITCHEN</text>
+  <text x="595" y="240" text-anchor="middle" font-family="monospace" font-size="11" fill="#57534A">4.2m × 3.0m</text>
+
+  <!-- Guest Bedroom + Bath (Rear Left) -->
+  <rect x="180" y="160" width="200" height="210" fill="#FAF9F6" stroke="#1C1B18" stroke-width="2" />
+  <text x="280" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#1C1B18">GUEST BEDROOM</text>
+  <text x="280" y="280" text-anchor="middle" font-family="monospace" font-size="11" fill="#57534A">3.6m × 3.8m</text>
+
+  <rect x="180" y="370" width="120" height="80" fill="#F4F1EA" stroke="#1C1B18" stroke-width="2" />
+  <text x="240" y="415" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#1C1B18">BATH</text>
+
+  <!-- Staircase -->
+  <rect x="300" y="370" width="80" height="80" fill="#F4F1EA" stroke="#1C1B18" stroke-width="2" />
+  <line x1="300" y1="386" x2="380" y2="386" stroke="#1C1B18" stroke-width="1" />
+  <line x1="300" y1="402" x2="380" y2="402" stroke="#1C1B18" stroke-width="1" />
+  <line x1="300" y1="418" x2="380" y2="418" stroke="#1C1B18" stroke-width="1" />
+  <line x1="300" y1="434" x2="380" y2="434" stroke="#1C1B18" stroke-width="1" />
+  <text x="340" y="362" text-anchor="middle" font-family="monospace" font-size="10" fill="#A65D43">UP ↑</text>
+
+  <!-- Structural Columns (Black Squares) -->
+  <g fill="#1C1B18">
+    <rect x="174" y="154" width="12" height="12" />
+    <rect x="374" y="154" width="12" height="12" />
+    <rect x="534" y="154" width="12" height="12" />
+    <rect x="714" y="154" width="12" height="12" />
+
+    <rect x="174" y="364" width="12" height="12" />
+    <rect x="374" y="364" width="12" height="12" />
+    <rect x="534" y="364" width="12" height="12" />
+    <rect x="714" y="364" width="12" height="12" />
+
+    <rect x="174" y="534" width="12" height="12" />
+    <rect x="464" y="534" width="12" height="12" />
+    <rect x="714" y="534" width="12" height="12" />
+
+    <rect x="174" y="734" width="12" height="12" />
+    <rect x="464" y="734" width="12" height="12" />
+    <rect x="714" y="734" width="12" height="12" />
+  </g>
+
+  <!-- Main Door Opening -->
+  <rect x="330" y="734" width="60" height="12" fill="#A65D43" />
+  <text x="360" y="768" text-anchor="middle" font-family="monospace" font-size="11" fill="#A65D43">MAIN ENTRY</text>
+</svg>
